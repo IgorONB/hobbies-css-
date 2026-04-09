@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+  
+  /* Header */
+  .header {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+  }
+  
+  /* Menu */
+  .navbar {
+    background-color: #333;
+  }
+  
+  .itens {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .itens li {
+    margin: 10px;
+  }
+  
+  .itens a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  /* Conteúdo */
+  h1 {
+    margin: 20px;
+  }
+  
+  img {
+    width: 200px;
+    margin: 20px;
+  }
+  
+  /* Layout centralizado */
+  body {
+    text-align: center;
+  }
+  
+  img {
+    border-radius: 50%;
+  }
+  
+  .foto-perfil {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .lista-hobbies li {
+    font-size: 26px;
+    margin: 10px 0;
+    font-weight: bold;
+  }
+  
+  /* Remove as bolinhas da lista e centraliza */
+  .lista-contatos {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; /* Espaço entre os links */
+    margin-top: 20px;
+  }
+  
+  /* Estiliza os links como botões */
+  .lista-contatos a {
+    text-decoration: none; /* Remove o sublinhado */
+    color: white;
+    background-color: #ff0000; /* Vermelho padrão do YouTube, pode mudar */
+    padding: 10px 20px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.3s; /* Efeito suave ao passar o mouse */
+  }
+  
+  /* Efeito ao passar o mouse (Hover) */
+  .lista-contatos a:hover {
+    background-color: #cc0000;
+    transform: scale(1.05); /* Aumenta um pouquinho */
+  }
+  
+  /* Ajuste da imagem do logo */
+  img {
+    display: block;
+    margin: 30px auto;
+    border-radius: 10px;
+  }
+  
+  /* Importando uma fonte mais moderna */
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+  
+  body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+  }
+  
+  /* Deixar o Menu (Navbar) mais elegante */
+  .navbar {
+      background-color: #1a1a1a;
+      padding: 1rem 0;
+  }
+  
+  .itens {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+  }
+  
+  .itens a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      transition: 0.3s;
+  }
+  
+  .itens a:hover {
+      color: #ff0000;
+  }
+  
+  .hobbies-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .hobby-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    font-weight: bold;
+    transition: transform 0.3s;
+  }
+  
+  .hobby-card:hover {
+    transform: translateY(-5px);
+    border-bottom: 3px solid #ff0000;
+  }
+  
+  /* Centralizar e estilizar a foto de perfil */
+  .perfil-foto {
+    width: 250px; /* Um pouco maior */
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* Deixa redonda, fica bem profissional */
+    border: 5px solid white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    margin: 20px auto;
+    display: block;
+  }
+  
+  .bem-vindo-texto {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Container para centralizar tudo */
+  .contatos-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  
+  /* Estilo base dos botões */
+  .btn-contato {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    width: 280px;
+    padding: 15px;
+    border-radius: 50px; /* Deixa os cantos bem arredondados */
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  /* Efeito ao passar o mouse */
+  .btn-contato:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  }
+  
+  /* Cores específicas de cada marca */
+  .youtube {
+    background-color: #FF0000;
+  }
+  
+  .email {
+    background-color: #4285F4; /* Azul Google */
+  }
+  
+  .instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  }
+  
+  /* Ajuste na imagem do logo abaixo dos botões */
+  img {
+    margin-top: 40px;
+    opacity: 0.8;
+  }
+  
